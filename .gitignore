@@ -1,0 +1,25 @@
+# Visual Studio Artifacts
+.vs/
+*.user
+*.suo
+*.ipch
+*.aps
+*.tlog
+*.log
+*.idb
+*.pdb
+*.ilk
+*.obj
+*.pch
+
+# Build results
+x64/
+Debug/
+Release/
+*.exe
+*.dll
+*.lib
+
+# Other
+.vscode/
+*.db
